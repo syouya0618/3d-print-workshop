@@ -19,6 +19,10 @@
 
 作品ページで部品表と印刷条件を確認してください。季節の飾りは実機での全数検証を行っていません。3MFは機種と材料を確認し、再スライスして使用してください。STLはmm単位。棚下ロッドホルダーの `_x1` は1個、`_x2` は2個。嵌合する部品は試験片から印刷してください。
 
+## 設計をたどる
+
+[平置き版・旧干支・Fusion履歴](projects/seasonal/archive/)　·　[分解図・嵌合試験片・検査記録](projects/seasonal/engineering/)　·　[原画・設計指示](projects/seasonal/concepts/)
+
 ## ライセンス
 
 Copyright © 2026 syouya0618
