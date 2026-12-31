@@ -2,7 +2,7 @@
 
 年越しそばを抱えた午と、鏡餅になった未。小さな干支のペアから、光の透けるツリーまで、飾る場所に合わせて選べます。
 
-**画像か作品名を選ぶと、寸法・印刷条件・その作品のZIPを開けます。**　[全データの配布ページ](https://github.com/syouya0618/3d-print-workshop/releases/tag/seasonal-2026.12) · [設計ソース一式](https://github.com/syouya0618/3d-print-workshop/releases/download/seasonal-2026.12/Seasonal_CAD.zip) · [SHA-256](SHA256SUMS.txt)
+**画像か作品名を選ぶと、寸法・印刷条件・その作品のZIPを開けます。**　[現行版の配布ページ](https://github.com/syouya0618/3d-print-workshop/releases/tag/seasonal-2026.12) · [設計ソース一式](https://github.com/syouya0618/3d-print-workshop/releases/download/seasonal-2026.12/Seasonal_CAD.zip) · [SHA-256](SHA256SUMS.txt)
 
 ## 迎春
 
@@ -25,6 +25,15 @@
 | 高さ75 mmの2体。標準・精細ペアと各単体 | ツリー3種、ランタン、そり、吊り飾り、サンタの全16作品 · [部品表](Christmas_Parts.csv) |
 
 初めての多色印刷には、厚さ3.6 mmの **[F-03 雪結晶](Christmas_FDM_16.md)** が手軽です。水色の本体に白を重ねます。サンタと雪だるまを両方飾るなら、標準ペアでまとめて刷ると単体2回より約11時間38分、約194 gを節約できます。いずれもスライサーでの試算です。
+
+## 設計履歴と試験資料
+
+| [旧版とFusionの履歴](archive/) | [分解図と試験片](engineering/) | [原画と設計指示](concepts/) |
+|:---:|:---:|:---:|
+| [![サンタと雪だるまの平置き版](archive/Flat.png)](archive/) | [![クリスマスツリーの分解図](engineering/Exploded.png)](engineering/) | [![午と未の原画](concepts/Zodiac.png)](concepts/) |
+| 平置き版・初代の干支・ツリーの中間版 | 嵌合試験・別角度・制作時の検査結果 | 原画14枚と造形の指示文 |
+
+旧ツリーには部品同士が干渉する版があります。完成品の印刷には上の作品一覧をお使いください。 [技術資料と旧版のZIP一覧](https://github.com/syouya0618/3d-print-workshop/releases/tag/seasonal-history-2026.12) · [追加分のSHA-256](HISTORY_SHA256SUMS.txt)
 
 ## 印刷と編集
 
